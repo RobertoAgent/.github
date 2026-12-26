@@ -24,4 +24,4 @@ Our forward deployed engineers find the work slowing you down, build the app or 
 - [Connect ChatGPT, Cursor or Meta Muse to Roberto](https://github.com/RobertoAgent/roberto-agent-plugins)
 - [Find your industry](https://robertoagent.com/industries)
 
-[X](https://x.com/RobertoAgentApp) · [YouTube](https://www.youtube.com/@RobertoAgentApp) · [Blog](https://robertoagent.com/blog)
+[X](https://x.com/RobertoAgentHQ) · [YouTube](https://www.youtube.com/@RobertoAgentApp) · [Blog](https://robertoagent.com/blog)
